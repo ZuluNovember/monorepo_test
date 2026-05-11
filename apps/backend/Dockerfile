@@ -34,5 +34,3 @@ WORKDIR /app
 COPY --from=builder --chown=nonroot:nonroot /app/apps/backend/dist/server ./
 
 CMD ["./server"]
-
-EXPOSE 3000
